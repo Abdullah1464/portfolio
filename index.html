@@ -3,167 +3,270 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muhammad Abdullah</title>
-<meta name="description" content="Software engineer across QA automation, release engineering and backend development, moving into product. Java, Playwright, NestJS, AWS, Datadog.">
-<meta property="og:title" content="Muhammad Abdullah">
-<meta property="og:description" content="QA automation, release engineering, backend development and product.">
+<title>Muhammad Abdullah — Full Stack AI Software Engineer</title>
+<meta name="description" content="Full Stack AI Software Engineer. I build full-stack products and AI agents that find bugs, propose fixes and keep releases reliable.">
+<meta property="og:title" content="Muhammad Abdullah — Full Stack AI Software Engineer">
+<meta property="og:description" content="Full-stack products and AI agents that find bugs and ship fixes with a human in the loop.">
 <meta property="og:image" content="profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F5F6FA;--surface:#fff;--ink:#12142B;--muted:#586079;--line:#DCE0EC;--accent:#6D28D9;--soft:#EEE7FB;
+:root{--ink:#0B1024;--ink2:#141B3A;--bg:#F5F6FA;--surface:#fff;--text:#12142B;--muted:#586079;--line:#DCE0EC;
+--amber:#FFB44A;--blue:#4F7CFF;--soft:#E8EEFF;--green:#34D399;
 --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;--body:"Instrument Sans","Helvetica Neue",Arial,sans-serif}
-body[data-lens=qa]{--accent:#0F766E;--soft:#DDF3EF}
-body[data-lens=eng]{--accent:#1D4ED8;--soft:#E1EAFD}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased;transition:background .3s}
+body{background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.02em}
-nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+
+/* hero */
+.top{background:var(--ink);color:#fff;border-radius:0 0 40px 40px;overflow:hidden;position:relative}
+.top::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+nav{position:relative;display:flex;justify-content:space-between;align-items:center;padding:24px 0}
 nav .brand{font:700 1.15rem var(--display);text-decoration:none}
 nav ul{display:flex;gap:26px;list-style:none;padding:0}
-nav ul a{text-decoration:none;color:var(--muted);font-weight:500;font-size:.98rem}
-nav ul a:hover{color:var(--ink)}
+nav ul a{text-decoration:none;color:#B7BFDA;font-weight:500;font-size:.98rem}
+nav ul a:hover{color:#fff}
+.hero{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;padding:40px 0 84px}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;font-weight:600;color:#D8DEF5;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:6px 14px;border-radius:999px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(52,211,153,.2)}
+.hero h1{margin-top:22px;font-size:clamp(2.9rem,6.6vw,5.2rem);font-weight:800;letter-spacing:-.04em}
+.role{margin-top:14px;font:700 clamp(1.3rem,2.6vw,1.75rem) var(--display);color:var(--amber)}
+.lede{margin-top:18px;max-width:34em;color:#B7BFDA;font-size:1.14rem}
+.links{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid currentColor}
+.btn.primary{background:var(--amber);color:var(--ink);border-color:var(--amber)}
+.btn.primary:hover{background:#fff;border-color:#fff}
+.btn:not(.primary):hover{background:rgba(255,255,255,.1)}
+.stats{margin-top:38px;display:flex;flex-wrap:wrap;gap:12px 34px}
+.stats b{display:block;font:800 1.7rem var(--display);color:#fff}
+.stats span{font-size:.88rem;color:#9AA4C4}
+.photo-wrap{position:relative;justify-self:center;width:min(100%,380px)}
+.photo-wrap::before{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px dashed rgba(255,180,74,.55);animation:spin 40s linear infinite}
+.photo{position:relative;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:50%;display:block;border:6px solid var(--ink2)}
+@keyframes spin{to{transform:rotate(360deg)}}
 
-.lens{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px;gap:2px}
-.lens button{font:600 .95rem var(--body);border:0;background:none;color:var(--muted);padding:9px 18px;border-radius:999px;cursor:pointer}
-.lens button[aria-pressed=true]{background:var(--accent);color:#fff}
-.lens-note{margin-top:10px;font-size:.9rem;color:var(--muted)}
+/* sections */
+section{padding:84px 0}
+.eyebrow{font:600 .85rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+section h2{font-size:clamp(2rem,3.8vw,2.8rem);margin-bottom:36px}
+.intro{max-width:46em;font-size:1.18rem}
 
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;padding:36px 0 56px}
-.hero h1{margin-top:0;font-size:clamp(2.7rem,6vw,4.7rem);font-weight:800;letter-spacing:-.035em}
-.role{margin-top:16px;font:700 1.35rem var(--display);color:var(--accent)}
-.lede{margin-top:18px;max-width:35em;color:var(--muted);font-size:1.12rem}
-.links{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
-.btn.primary{background:var(--ink);color:#fff}
-.btn.primary:hover{background:var(--accent);border-color:var(--accent)}
-.btn:not(.primary):hover{background:var(--surface)}
+/* featured agent */
+.feature{background:var(--ink);color:#fff;border-radius:36px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.feature .eyebrow{color:var(--amber)}
+.feature h2{margin-bottom:18px;color:#fff}
+.feature p{color:#B7BFDA}
+.feature ul{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.feature li{padding-left:28px;position:relative;color:#D8DEF5}
+.feature li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:14px;border-radius:50%;background:var(--blue)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;padding:0;list-style:none}
+.tags li{font-size:.82rem;font-weight:600;background:var(--soft);color:#2748B8;padding:4px 12px;border-radius:999px;padding-left:12px}
+.tags li::before{display:none}
+.feature .tags li{background:rgba(255,255,255,.1);color:#D8DEF5}
+.flow{background:var(--ink2);border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:26px}
+.flow h3{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#9AA4C4;font-family:var(--body);font-weight:600;margin-bottom:18px;display:flex;justify-content:space-between}
+.step{position:relative;display:flex;gap:16px;align-items:flex-start;padding:0 0 22px;opacity:.38;transition:opacity .4s}
+.step:last-child{padding-bottom:0}
+.step::before{content:"";position:absolute;left:19px;top:42px;bottom:2px;width:2px;background:rgba(255,255,255,.14)}
+.step:last-child::before{display:none}
+.num{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:700 .95rem var(--display);background:rgba(255,255,255,.1);transition:all .4s}
+.step b{display:block;font:700 1.05rem var(--display)}
+.step span{font-size:.92rem;color:#9AA4C4}
+.step.on{opacity:1}
+.step.on .num{background:var(--blue)}
+.step.gate.on .num{background:var(--amber);color:var(--ink);animation:pulse 1.4s ease-out infinite}
+.step.done .num{background:var(--green);color:var(--ink)}
+.step.done{opacity:1}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,180,74,.55)}100%{box-shadow:0 0 0 14px rgba(255,180,74,0)}}
+.badge{display:inline-block;margin-top:8px;font:600 .78rem var(--body);padding:3px 10px;border-radius:999px;background:rgba(255,180,74,.16);color:var(--amber)}
 
-.visual{position:relative;padding:0 0 76px 22px}
-.visual::before{content:"";position:absolute;inset:22px 0 76px 0;background:var(--accent);border-radius:32px;transition:background .3s}
-.photo{position:relative;width:calc(100% - 22px);aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:28px;display:block;box-shadow:0 20px 40px -22px rgba(18,20,43,.6)}
-.gate{position:absolute;left:-30px;right:30px;bottom:0;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:0 16px 32px -18px rgba(18,20,43,.55)}
-.gate h3{font-size:.98rem;display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
-.gate .state{font:600 .78rem var(--body);color:#B45309;background:#FEF3E2;padding:3px 10px;border-radius:999px;white-space:nowrap}
-.gate.done .state{color:var(--accent);background:var(--soft)}
-.gate ul{padding:0}
-.gate li{list-style:none;display:flex;gap:10px;align-items:center;font-size:.9rem;padding:3px 0;color:var(--muted)}
-.gate li::before{content:"";width:16px;height:16px;border-radius:50%;border:2px solid var(--line);flex:none;transition:all .25s}
-.gate li.ok{color:var(--ink)}
-.gate li.ok::before{background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.7 2.7L12 5.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat;border-color:var(--accent)}
-
-.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-bottom:72px}
-.strip div{background:var(--surface);border-radius:18px;padding:24px 26px;border-top:4px solid var(--accent)}
-.strip h3{font-size:1.15rem;margin-bottom:8px}
-.strip p{color:var(--muted);font-size:.98rem}
-
-section{padding:72px 0;border-top:1px solid var(--line)}
-section h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin-bottom:34px}
-.intro{max-width:44em;font-size:1.15rem}
-.job{display:grid;grid-template-columns:200px 1fr;gap:40px;padding:34px 0;border-top:1px solid var(--line)}
+/* product */
+.product{background:var(--surface);border:1px solid var(--line);border-radius:36px;padding:52px;margin-bottom:28px}
+.product-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:12px}
+.product-head h2{margin-bottom:0;font-size:clamp(2.2rem,4.4vw,3.2rem)}
+.solo{display:inline-block;font:600 .82rem var(--body);background:var(--soft);color:#2748B8;padding:5px 14px;border-radius:999px;margin-bottom:14px}
+.product>p{max-width:46em;color:var(--muted);font-size:1.12rem;margin:14px 0 30px}
+.caps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:30px}
+.caps div{background:var(--bg);border-radius:18px;padding:20px 22px}
+.caps h3{font-size:1.02rem;margin-bottom:6px}
+.caps p{font-size:.94rem;color:var(--muted);line-height:1.55}
+.product .btn{background:var(--ink);color:#fff;border-color:var(--ink)}
+.product .btn:hover{background:var(--blue);border-color:var(--blue)}
+.product .tags{margin:0 0 0 auto}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+/* experience */
+.job{display:grid;grid-template-columns:210px 1fr;gap:40px;padding:34px 0;border-top:1px solid var(--line)}
 .job:first-of-type{border-top:0;padding-top:0}
 .when{color:var(--muted);font-weight:500;font-size:.95rem}
 .job h3{font-size:1.5rem}
-.where{color:var(--accent);font-weight:600;margin:4px 0 14px}
-.job ul{padding-left:1.1em;display:grid;gap:10px;max-width:46em}
-.job li::marker{color:var(--accent)}
-.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px}
-.card h3{font-size:1.25rem;margin-bottom:10px}
+.where{color:var(--blue);font-weight:600;margin:4px 0 14px}
+.job ul{padding-left:1.1em;display:grid;gap:10px;max-width:48em}
+.job li::marker{color:var(--blue)}
+
+/* work */
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px -22px rgba(18,20,43,.4)}
+.card h3{font-size:1.2rem;margin-bottom:10px}
 .card p{color:var(--muted);font-size:1rem}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
-.tags li{font-size:.82rem;font-weight:600;background:var(--soft);color:var(--accent);padding:4px 11px;border-radius:999px}
-.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
-.skills div{padding:20px 0;border-top:1px solid var(--line)}
-.skills h3{font-size:1.05rem;margin-bottom:6px}
-.skills p{color:var(--muted)}
-.edu{max-width:44em}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.skills div{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px 26px}
+.skills h3{font-size:1.05rem;margin-bottom:12px}
+.skills ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.skills li{font-size:.88rem;font-weight:500;background:var(--bg);border:1px solid var(--line);padding:4px 12px;border-radius:999px}
+.edu{max-width:46em}
 .edu h3{font-size:1.4rem}
 .edu p{color:var(--muted);margin-top:6px}
-.contact{background:var(--ink);color:#fff;border-top:0;margin-top:40px}
-.contact p{max-width:34em;color:#C9CEE0}
-.contact .btn{border-color:#fff;color:#fff}
-.contact .btn.primary{background:#fff;color:var(--ink)}
-.contact .btn:not(.primary):hover{background:rgba(255,255,255,.14)}
-footer{padding:26px 0;color:var(--muted);font-size:.9rem}
 
-body[data-lens=pm] [data-l]:not([data-l~=pm]),
-body[data-lens=qa] [data-l]:not([data-l~=qa]),
-body[data-lens=eng] [data-l]:not([data-l~=eng]){display:none}
+.contact{background:var(--ink);color:#fff;border-radius:40px 40px 0 0;text-align:center;padding:84px 0}
+.contact h2{color:#fff;margin-bottom:14px}
+.contact p{max-width:30em;margin:0 auto;color:#B7BFDA}
+.contact .links{justify-content:center}
+footer{background:var(--ink);color:#8E98BA;text-align:center;font-size:.9rem;padding:0 0 28px}
 
-@media (max-width:860px){
- .hero{grid-template-columns:1fr;gap:36px}
- .gate{left:10px;right:10px}
- .visual{padding-left:0}.photo{width:100%}
- .strip,.projects,.skills{grid-template-columns:1fr}
+@media (max-width:900px){
+ .caps{grid-template-columns:1fr}.product{padding:30px 22px}
+ .hero{grid-template-columns:1fr;gap:44px;padding-bottom:64px}
+ .photo-wrap{width:min(78%,300px);order:-1;justify-self:start}
+ .feature{grid-template-columns:1fr;padding:32px 24px;gap:36px}
+ .projects,.skills{grid-template-columns:1fr}
  .job{grid-template-columns:1fr;gap:6px}
 }
-@media (max-width:520px){nav ul li:nth-child(n+3){display:none}.lens button{padding:9px 13px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media (max-width:520px){nav ul li:nth-child(n+3){display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body data-lens="pm">
-<div class="wrap">
- <nav aria-label="Main">
-  <a class="brand" href="#top">Muhammad Abdullah</a>
-  <ul><li><a href="#work">Experience</a></li><li><a href="#projects">Work</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
- </nav>
- <header class="hero" id="top">
-  <div>
-   <h1>Muhammad Abdullah</h1>
-   <p class="role" id="role"></p>
-   <p class="lede" id="lede"></p>
-   <div class="links">
-    <a class="btn primary" href="mailto:m.abdullahdev15@gmail.com">Email me</a>
-    <a class="btn" href="https://www.linkedin.com/in/muhammad-abdullah-87236423a/" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn" href="https://github.com/Abdullah1464" target="_blank" rel="noopener">GitHub</a>
+<body>
+<div class="top">
+ <div class="wrap">
+  <nav aria-label="Main">
+   <a class="brand" href="#">Muhammad Abdullah</a>
+   <ul><li><a href="#walletfinder">Products</a></li><li><a href="#agent">AI Agent</a></li><li><a href="#work">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
+  </nav>
+  <header class="hero">
+   <div>
+    <span class="pill"><i></i>Open to opportunities</span>
+    <h1>Muhammad Abdullah</h1>
+    <p class="role">Full Stack AI Software Engineer</p>
+    <p class="lede">I build full-stack products and AI agents that find bugs, propose fixes and keep releases reliable, with a human always in the loop.</p>
+    <div class="links">
+     <a class="btn primary" href="mailto:m.abdullahdev15@gmail.com">Get in touch</a>
+     <a class="btn" href="#walletfinder">My products</a>
+     <a class="btn" href="https://github.com/Abdullah1464" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="stats">
+     <div><b>2+ yrs</b><span>shipping software</span></div>
+     <div><b>2</b><span>live products I built</span></div>
+     <div><b>3 chains</b><span>live data pipelines</span></div>
+     <div><b>4</b><span>IoT hardware lines</span></div>
+    </div>
    </div>
-  </div>
-  <div class="visual">
-   <img class="photo" src="profile.jpg" alt="Portrait of Muhammad Abdullah" width="600" height="600">
-   <div class="gate" id="gate" role="status">
-    <h3><span id="gtitle"></span><span class="state" id="state"></span></h3>
-    <ul id="glist"></ul>
-   </div>
-  </div>
- </header>
- <div class="strip" id="strip"></div>
+   <div class="photo-wrap"><img class="photo" src="profile.jpg" alt="Portrait of Muhammad Abdullah" width="600" height="600"></div>
+  </header>
+ </div>
 </div>
 
 <section id="about"><div class="wrap">
- <h2>About</h2>
- <p class="intro" id="about-text"></p>
+ <p class="eyebrow">About</p>
+ <p class="intro">I'm a full-stack engineer who works with AI every day. I built WalletFinder.ai, a live stock and crypto intelligence platform, entirely on my own, with real-time data pipelines across Ethereum, Solana and Base. I also built SentioGov, a federal contracting intelligence platform. At Motive I help ship weekly releases for a 5,000+ employee company with Java and Playwright suites, live hardware testing and AI-assisted debugging. I also build AI agents that take on the tedious parts of engineering, with a person approving every change.</p>
 </div></section>
 
-<section id="work"><div class="wrap">
- <h2>Experience</h2>
+<section id="walletfinder" style="padding-top:0"><div class="wrap">
+ <div class="product">
+  <div class="product-head">
+   <div><span class="solo">Designed, built and launched solo</span><p class="eyebrow">Flagship product</p><h2>WalletFinder.ai</h2></div>
+  </div>
+  <p>A live stock and crypto intelligence platform that helps traders find profitable on-chain wallets across Ethereum, Solana and Base, follow their moves and act on them. I built it entirely on my own, from the data pipelines to the web app, alerts and billing.</p>
+  <div class="caps">
+   <div><h3>Wallet and trade discovery</h3><p>Browse any wallet's history and net profit, and filter by PnL, win rate, speed and many other metrics.</p></div>
+   <div><h3>Custom filters and presets</h3><p>Combine filters, save presets and export filtered data for offline analysis.</p></div>
+   <div><h3>Instant Telegram alerts</h3><p>Notifications the moment a watched wallet buys, swaps or sells.</p></div>
+   <div><h3>Risk and scam detection</h3><p>Contract verification and automatic flags for risky wallets and tokens.</p></div>
+   <div><h3>Token intelligence</h3><p>Security audits, holder distribution, social sentiment and full price history.</p></div>
+   <div><h3>AI market assistant</h3><p>An in-product assistant that answers questions about markets, wallets and stocks from live data.</p></div>
+  </div>
+  <div class="foot">
+   <a class="btn" href="https://walletfinder.ai" target="_blank" rel="noopener">Visit walletfinder.ai ↗</a>
+   <ul class="tags"><li>Ethereum</li><li>Solana</li><li>Base</li><li>Telegram</li><li>Stripe</li><li>AWS Cognito</li><li>AI assistant</li></ul>
+  </div>
+ </div>
+</div></section>
+
+<section id="sentiogov" style="padding-top:0"><div class="wrap">
+ <div class="product">
+  <div class="product-head">
+   <div><span class="solo">Live product · built by me</span><p class="eyebrow">Product</p><h2>SentioGov</h2></div>
+  </div>
+  <p>A federal recompete intelligence platform. It watches every government contract coming due in a contractor's market and tells the team which ones to defend, pursue, watch or skip, using public federal records as its source.</p>
+  <div class="caps">
+   <div><h3>Company profile from public data</h3><p>Finds a company by name or UEI and builds its profile from USAspending and SAM.gov: agencies, vehicles and typical contract size.</p></div>
+   <div><h3>Reliable end dates</h3><p>Reconciles modifications, extensions and forecasts into one date, with a confidence level and the sources behind it.</p></div>
+   <div><h3>Defend, Pursue, Watch, Pass</h3><p>A pipeline that sorts every contract into a decision, with a risk level and a next action.</p></div>
+   <div><h3>Monday email digest</h3><p>A weekly email with only what changed: due and at-risk contracts and new deadlines.</p></div>
+   <div><h3>Team workspace</h3><p>Seats, roles (owner, capture, executive), invites and ownership transfer for each company.</p></div>
+   <div><h3>30-day pilot results</h3><p>A results screen that tracks whether the team confirmed its profile, invited people and acted on contracts.</p></div>
+  </div>
+  <div class="foot">
+   <a class="btn" href="https://sentiogov.com" target="_blank" rel="noopener">Visit sentiogov.com ↗</a>
+   <ul class="tags"><li>USAspending</li><li>SAM.gov</li><li>Data pipelines</li><li>Email digests</li><li>Team roles</li></ul>
+  </div>
+ </div>
+</div></section>
+
+<section id="agent" style="padding-top:0"><div class="wrap">
+ <div class="feature">
+  <div>
+   <p class="eyebrow">Featured project</p>
+   <h2>AI agent that audits a whole codebase and raises the PR</h2>
+   <p>I built an agent that reads an entire codebase, finds bugs, and brings each one to me as an issue. Nothing moves forward until I review it. Once I approve an issue, the agent raises a pull request with the fix.</p>
+   <ul>
+    <li>Scans the full repository, not just the files in a diff</li>
+    <li>Human-in-the-loop: every issue needs my approval first</li>
+    <li>Approved issues become pull requests automatically</li>
+   </ul>
+   <ul class="tags"><li>AI agents</li><li>Human-in-the-loop</li><li>Code analysis</li><li>Automated PRs</li></ul>
+  </div>
+  <div class="flow" aria-label="How the agent works">
+   <h3><span>How it works</span><span>Agent run</span></h3>
+   <div class="step"><div class="num">1</div><div><b>Scan the codebase</b><span>Reads the whole repository</span></div></div>
+   <div class="step"><div class="num">2</div><div><b>Find bugs</b><span>Reports each one as an issue</span></div></div>
+   <div class="step gate"><div class="num">3</div><div><b>Human review</b><span>I approve or reject every issue</span><div><span class="badge" id="badge">Waiting for approval</span></div></div></div>
+   <div class="step"><div class="num">4</div><div><b>Raise the PR</b><span>Approved fixes open a pull request</span></div></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="work" style="padding-top:0"><div class="wrap">
+ <p class="eyebrow">Experience</p>
+ <h2>Where I've shipped</h2>
  <article class="job">
   <p class="when">Sep 2025 – Aug 2026<br>Remote, Islamabad</p>
   <div><h3>Software Engineer, QA (L3)</h3><p class="where">Motive</p>
   <ul>
-   <li data-l="pm qa eng">Supported weekly release cycles at a 5,000+ employee company by building and maintaining Java/JUnit and Playwright test suites, expanding regression and API/UI coverage.</li>
-   <li data-l="qa eng">Sped up bug fixes by diagnosing backend and frontend defects with AI-assisted tools (Claude CLI, Cursor, GitHub Copilot) and shipping PRs with unit tests alongside engineers.</li>
-   <li data-l="qa">Made 4 IoT hardware lines release-ready (ELD, DC53, DC54, AIDC+) through live hardware testing (breakout boards, serial, PCAN) and mobile API validation (Charles Proxy, Firebase, LambdaTest).</li>
-   <li data-l="qa eng">Caught release-blocking defects early by validating backends with SQL and Postman, simulating edge cases in the Rails console on staging, and watching service health in AWS and Datadog before every weekly release.</li>
-   <li data-l="pm qa">Reduced post-release defect leakage across a 12-person Safety QA org by owning JIRA bug triage, driving root-cause analysis with developers and leading pre-release checklist reviews.</li>
-   <li data-l="pm qa">Served as release manager: coordinated QA sign-off across the Safety org each release, then owned post-release support and on-call triage for customer-reported issues.</li>
+   <li>Supported weekly release cycles at a 5,000+ employee company by building and maintaining Java/JUnit and Playwright test suites, expanding regression and API/UI coverage.</li>
+   <li>Sped up bug fixes by diagnosing backend and frontend defects with AI-assisted tools (Claude CLI, Cursor, GitHub Copilot) and shipping PRs with unit tests alongside engineers.</li>
+   <li>Made 4 IoT hardware lines release-ready (ELD, DC53, DC54, AIDC+) through live hardware testing (breakout boards, serial, PCAN) and mobile API validation (Charles Proxy, Firebase, LambdaTest).</li>
+   <li>Caught release-blocking defects early by validating backends with SQL and Postman, simulating edge cases in the Rails console on staging, and watching service health in AWS and Datadog before every weekly release.</li>
+   <li>Reduced post-release defect leakage across a 12-person Safety QA org by owning JIRA bug triage, driving root-cause analysis with developers and leading pre-release checklist reviews.</li>
+   <li>Served as release manager: coordinated QA sign-off across the Safety org each release, then owned post-release support and on-call triage for customer-reported issues.</li>
   </ul></div>
  </article>
  <article class="job">
   <p class="when">Sep 2024 – Aug 2025<br>Islamabad</p>
   <div><h3>Associate Software Engineer</h3><p class="where">Funavry Technologies · early-stage crypto/fintech analytics</p>
   <ul>
-   <li data-l="pm eng">Architected a NestJS/Next.js platform that ingests multi-chain data (Ethereum, Base, Solana) into OpenSearch for real-time on-chain analytics.</li>
-   <li data-l="pm eng">Built wallet, trade and token discovery APIs with PnL analytics and multi-metric filtering for deeper portfolio insight.</li>
-   <li data-l="pm eng">Shipped "Discover Stocks": predictive scoring, pre-move opportunity detection and live market-data integration.</li>
-   <li data-l="eng">Developed a Python DEX swap parser (Uniswap V2/V3) with live block monitoring across 3 chains, plus a parallel Solana trade-ingestion and PnL aggregation pipeline.</li>
-   <li data-l="pm eng">Grew monetization and security by integrating Stripe subscriptions, Telegram alerts, watchlists, Cognito/Google auth and a guarded Mentor AI microservice.</li>
-   <li data-l="qa">Built and shipped backend features end to end, giving me the developer's view of what makes a release hard to test.</li>
+   <li>Architected a NestJS/Next.js platform that ingests multi-chain data (Ethereum, Base, Solana) into OpenSearch for real-time on-chain analytics.</li>
+   <li>Built wallet, trade and token discovery APIs with PnL analytics and multi-metric filtering for deeper portfolio insight.</li>
+   <li>Shipped "Discover Stocks": predictive scoring, pre-move opportunity detection and live market-data integration.</li>
+   <li>Developed a Python DEX swap parser (Uniswap V2/V3) with live block monitoring across 3 chains, plus a parallel Solana trade-ingestion and PnL aggregation pipeline.</li>
+   <li>Grew monetization and security by integrating Stripe subscriptions, Telegram alerts, watchlists, Cognito/Google auth and a guarded Mentor AI microservice.</li>
   </ul></div>
  </article>
  <article class="job">
@@ -173,97 +276,70 @@ body[data-lens=eng] [data-l]:not([data-l~=eng]){display:none}
  </article>
 </div></section>
 
-<section id="projects"><div class="wrap">
- <h2>Selected work</h2>
+<section style="padding-top:0"><div class="wrap">
+ <p class="eyebrow">Selected work</p>
+ <h2>Things I've built</h2>
  <div class="projects">
-  <article class="card" data-l="pm qa"><h3>Release quality for a 12-person Safety QA org</h3><p>Test automation, hardware validation, backend checks and release management for weekly releases across web, mobile and four IoT device lines.</p><ul class="tags"><li>Java</li><li>Playwright</li><li>Postman</li><li>Datadog</li><li>JIRA</li></ul></article>
-  <article class="card" data-l="pm eng"><h3>Discover Stocks</h3><p>A discovery feature that scores opportunities before a move and pulls in live market data.</p><ul class="tags"><li>TypeScript</li><li>Market data</li><li>Predictive scoring</li></ul></article>
-  <article class="card" data-l="pm eng"><h3>Subscriptions, alerts and sign-in</h3><p>Stripe billing, Telegram alerts, watchlists, Cognito and Google auth, plus a guarded Mentor AI microservice.</p><ul class="tags"><li>Stripe</li><li>Cognito</li><li>Telegram</li></ul></article>
-  <article class="card" data-l="pm eng"><h3>On-chain analytics platform</h3><p>Multi-chain ingestion into OpenSearch with wallet, trade and token discovery APIs, PnL analytics and filtering.</p><ul class="tags"><li>NestJS</li><li>Next.js</li><li>OpenSearch</li></ul></article>
-  <article class="card" data-l="eng"><h3>DEX swap parser</h3><p>Uniswap V2/V3 parsing with live block monitoring across 3 chains, plus Solana trade ingestion and PnL aggregation.</p><ul class="tags"><li>Python</li><li>Ethereum</li><li>Base</li><li>Solana</li></ul></article>
-  <article class="card" data-l="qa eng"><h3>Hardware and mobile validation</h3><p>Live testing of ELD, DC53, DC54 and AIDC+ devices with breakout boards, serial and PCAN, plus mobile API checks.</p><ul class="tags"><li>PCAN</li><li>Charles Proxy</li><li>Firebase</li><li>LambdaTest</li></ul></article>
+  <article class="card"><h3>On-chain analytics platform</h3><p>Multi-chain ingestion into OpenSearch with wallet, trade and token discovery APIs, PnL analytics and filtering.</p><ul class="tags"><li>NestJS</li><li>Next.js</li><li>OpenSearch</li></ul></article>
+  <article class="card"><h3>DEX swap parser</h3><p>Uniswap V2/V3 parsing with live block monitoring across 3 chains, plus Solana trade ingestion and PnL aggregation.</p><ul class="tags"><li>Python</li><li>Ethereum</li><li>Solana</li></ul></article>
+  <article class="card"><h3>Discover Stocks</h3><p>Predictive scoring and pre-move opportunity detection backed by live market data.</p><ul class="tags"><li>TypeScript</li><li>Market data</li></ul></article>
+  <article class="card"><h3>Subscriptions, alerts and auth</h3><p>Stripe billing, Telegram alerts, watchlists, Cognito and Google sign-in, plus a guarded Mentor AI microservice.</p><ul class="tags"><li>Stripe</li><li>Cognito</li><li>Telegram</li></ul></article>
+  <article class="card"><h3>Release quality platform work</h3><p>Java and Playwright suites, backend validation and release management for weekly releases across web, mobile and IoT.</p><ul class="tags"><li>Java</li><li>Playwright</li><li>Datadog</li></ul></article>
+  <article class="card"><h3>Hardware and mobile validation</h3><p>Live testing of ELD, DC53, DC54 and AIDC+ devices with breakout boards, serial and PCAN, plus mobile API checks.</p><ul class="tags"><li>PCAN</li><li>Firebase</li><li>LambdaTest</li></ul></article>
  </div>
 </div></section>
 
-<section id="skills"><div class="wrap">
- <h2>Skills</h2>
+<section id="skills" style="padding-top:0"><div class="wrap">
+ <p class="eyebrow">Skills</p>
+ <h2>Tools I work with</h2>
  <div class="skills">
-  <div><h3>Languages</h3><p>Java, TypeScript, JavaScript, Python, C++, C, C#, SQL, NoSQL</p></div>
-  <div><h3>Test automation and QA</h3><p>JUnit, Playwright, Postman, TestRail, Charles Proxy, LambdaTest, Firebase, TrackJS, regression, API and performance testing</p></div>
-  <div><h3>Backend</h3><p>NestJS, Node.js, RESTful APIs, WebSockets, Rails console</p></div>
-  <div><h3>Data, cloud and monitoring</h3><p>AWS, Datadog, Snowflake, Redash, Rootly, observability</p></div>
-  <div><h3>Release and collaboration</h3><p>JIRA, Confluence, Slack, Okta, Figma, Glean, release management, Agile ceremonies</p></div>
-  <div><h3>Dev tools and AI</h3><p>Git, GitHub, GitLab, VS Code, Cursor, Claude CLI, GitHub Copilot</p></div>
+  <div><h3>Languages</h3><ul><li>Java</li><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>C++</li><li>C</li><li>C#</li><li>SQL</li><li>NoSQL</li></ul></div>
+  <div><h3>Full stack</h3><ul><li>NestJS</li><li>Next.js</li><li>Node.js</li><li>REST APIs</li><li>WebSockets</li><li>OpenSearch</li></ul></div>
+  <div><h3>AI and dev tools</h3><ul><li>AI agents</li><li>Claude CLI</li><li>Cursor</li><li>GitHub Copilot</li><li>Git</li><li>GitHub</li><li>GitLab</li><li>VS Code</li></ul></div>
+  <div><h3>Testing and quality</h3><ul><li>JUnit</li><li>Playwright</li><li>Postman</li><li>TestRail</li><li>Charles Proxy</li><li>LambdaTest</li><li>Firebase</li><li>TrackJS</li></ul></div>
+  <div><h3>Cloud and data</h3><ul><li>AWS</li><li>Datadog</li><li>Snowflake</li><li>Redash</li><li>Rootly</li><li>Observability</li></ul></div>
+  <div><h3>Collaboration</h3><ul><li>JIRA</li><li>Confluence</li><li>Slack</li><li>Okta</li><li>Figma</li><li>Glean</li><li>Release management</li><li>Agile</li></ul></div>
  </div>
 </div></section>
 
-<section id="education"><div class="wrap edu">
- <h2>Education</h2>
+<section style="padding-top:0"><div class="wrap edu">
+ <p class="eyebrow">Education</p>
  <h3>BS in Computer Science, FAST-NUCES</h3>
  <p>Islamabad · Jun 2020 – Jun 2024 · GPA 3.0/4.0 · FAST Dean's List of Honor, twice</p>
  <p>Coursework: Data Structures, Design and Analysis of Algorithms, Distributed Data Engineering, Generative AI, Web Development, DevOps, MLOps.</p>
 </div></section>
 
 <section class="contact" id="contact"><div class="wrap">
- <h2>Let's talk</h2>
- <p id="cta"></p>
+ <h2>Let's build something</h2>
+ <p>I'm open to full-stack and AI engineering roles. Email is the quickest way to reach me.</p>
  <div class="links">
   <a class="btn primary" href="mailto:m.abdullahdev15@gmail.com">m.abdullahdev15@gmail.com</a>
   <a class="btn" href="https://www.linkedin.com/in/muhammad-abdullah-87236423a/" target="_blank" rel="noopener">LinkedIn</a>
   <a class="btn" href="https://github.com/Abdullah1464" target="_blank" rel="noopener">GitHub</a>
  </div>
 </div></section>
-<footer><div class="wrap">© <span id="yr">2026</span> Muhammad Abdullah</div></footer>
+<footer>© <span id="yr">2026</span> Muhammad Abdullah</footer>
 
 <script>
 (function(){
-var L={
-pm:{role:"Product Owner",
- lede:"I'm an engineer who has shipped subscription, alert and discovery features at a fintech startup, then owned release quality and customer-issue triage at Motive. I want to spend my time deciding what gets built and why.",
- about:"I started as a software engineer building a crypto and fintech analytics product, where I shipped features like Discover Stocks, Stripe subscriptions, Telegram alerts and watchlists. At Motive I moved into QA and release management for a 12-person Safety org, coordinating sign-off across teams and handling customer-reported issues after launch. That mix gives me a builder's view of how features get made and a customer's view of where they break. I'm now moving into product.",
- cta:"Open to product roles. Email is the quickest way to reach me.",
- title:"Features I've shipped",state:"Shipped",
- items:["Discover Stocks with predictive scoring","Stripe subscriptions","Telegram alerts and watchlists","Cognito and Google sign-in","Wallet and token discovery with PnL"],
- strip:[["Close to customers","I owned post-release support and on-call triage for customer-reported issues, so I know what users hit after launch."],["Cross-functional by default","I coordinated QA sign-off across the Safety org and worked with backend and frontend engineers on root causes."],["Built growth features","Subscriptions, alerts, watchlists and discovery: the features that bring users in and keep them coming back."]]},
-qa:{role:"QA Engineer, automation and manual",
- lede:"I build Java/JUnit and Playwright suites, test live hardware, validate backends and run release sign-off for weekly releases at a 5,000+ employee company.",
- about:"I'm a QA engineer with 2+ years across test automation, hardware and mobile testing, and release management. I write Java and Playwright suites, validate backends with SQL and Postman, and test IoT devices on real hardware. I also triage bugs, run root-cause analysis with developers and lead pre-release reviews. Because I've shipped production code myself, I can fix a defect, not just report it.",
- cta:"Open to QA roles, automation or manual. Email is the quickest way to reach me.",
- title:"Weekly release checklist",state:"All passed",
- items:["Java/JUnit and Playwright regression","API and UI coverage","Live hardware: ELD, DC53, DC54, AIDC+","Datadog and AWS service health","QA sign-off across Safety org"],
- strip:[["Automation","Java/JUnit and Playwright suites that grow regression and API/UI coverage every release."],["Hardware and mobile","Breakout boards, serial and PCAN on four IoT lines, plus mobile API checks with Charles Proxy and LambdaTest."],["Release ownership","JIRA triage, root-cause analysis, pre-release checklists and on-call support after launch."]]},
-eng:{role:"Software Engineer, backend and full stack",
- lede:"I build NestJS and Next.js products, real-time data pipelines in Python and the test suites that keep them reliable.",
- about:"I'm a software engineer with 2+ years of experience. At a crypto and fintech startup I architected a NestJS and Next.js platform that ingests multi-chain data into OpenSearch, and wrote a Python DEX swap parser with live block monitoring across 3 chains. At Motive I work on quality for weekly releases, shipping fixes with unit tests, and I use AI-assisted tools like Claude CLI, Cursor and GitHub Copilot every day.",
- cta:"Open to software engineering roles. Email is the quickest way to reach me.",
- title:"Systems I've built",state:"Built",
- items:["Multi-chain ingestion into OpenSearch","Uniswap V2/V3 swap parser, 3 chains","Solana trade and PnL pipeline","REST and WebSocket APIs","Java and Playwright suites at scale"],
- strip:[["Backend and data","NestJS, Node.js, OpenSearch and SQL behind real-time analytics and discovery APIs."],["Real-time pipelines","Live block monitoring and trade ingestion across Ethereum, Base and Solana."],["Ships with AI tools","Claude CLI, Cursor and GitHub Copilot in daily work, with unit tests in every PR."]]}
-};
-var $=function(i){return document.getElementById(i)},timers=[];
-function run(c){
- var items=document.querySelectorAll('#glist li'),g=$('gate'),s=$('state');
- timers.forEach(clearTimeout);timers=[];g.classList.remove('done');s.textContent='Running';
- items.forEach(function(li){li.classList.remove('ok')});
- function fin(){g.classList.add('done');s.textContent=c.state}
- if(matchMedia('(prefers-reduced-motion: reduce)').matches){items.forEach(function(li){li.classList.add('ok')});fin();return}
- items.forEach(function(li,i){timers.push(setTimeout(function(){li.classList.add('ok');if(i==items.length-1)fin()},600+i*550))});
-}
-function set(k,push){
- var c=L[k];document.body.dataset.lens=k;
- $('role').textContent=c.role;$('lede').textContent=c.lede;$('about-text').textContent=c.about;$('cta').textContent=c.cta;
- $('gtitle').textContent=c.title;
- $('glist').innerHTML=c.items.map(function(t){return '<li>'+t+'</li>'}).join('');
- $('strip').innerHTML=c.strip.map(function(x){return '<div><h3>'+x[0]+'</h3><p>'+x[1]+'</p></div>'}).join('');
- document.querySelectorAll('[data-set]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set==k)});
- document.title='Muhammad Abdullah — '+{pm:'Product Owner',qa:'QA Engineer',eng:'Software Engineer'}[k];
- if(push)history.replaceState(null,'','?role='+k+location.hash);
- run(c);
-}
-document.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set,true)})});
-var r=new URLSearchParams(location.search).get('role');
-set(L[r]?r:'pm',false);
-$('yr').textContent=new Date().getFullYear();
+ document.getElementById('yr').textContent=new Date().getFullYear();
+ var steps=document.querySelectorAll('.step'),badge=document.getElementById('badge'),t=[];
+ function clear(){t.forEach(clearTimeout);t=[];steps.forEach(function(s){s.className=s.className.replace(/ ?(on|done)/g,'')});badge.textContent='Waiting for approval'}
+ function show(i){steps[i].classList.add('on')}
+ function done(i){steps[i].classList.remove('on');steps[i].classList.add('done')}
+ function cycle(){
+  clear();
+  t.push(setTimeout(function(){show(0)},400));
+  t.push(setTimeout(function(){done(0);show(1)},1600));
+  t.push(setTimeout(function(){done(1);show(2)},2800));
+  t.push(setTimeout(function(){badge.textContent='Approved'},4800));
+  t.push(setTimeout(function(){done(2);show(3)},5400));
+  t.push(setTimeout(function(){done(3)},6600));
+  t.push(setTimeout(cycle,9500));
+ }
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){steps.forEach(function(s){s.classList.add('done')});badge.textContent='Approved';return}
+ var f=document.getElementById('agent'),started=false;
+ new IntersectionObserver(function(e){if(e[0].isIntersecting&&!started){started=true;cycle()}},{threshold:.35}).observe(f);
 })();
 </script>
 </body>
