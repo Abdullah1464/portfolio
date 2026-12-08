@@ -29,7 +29,7 @@ h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.02em}
 nav{position:relative;display:flex;justify-content:space-between;align-items:center;padding:24px 0}
 nav .brand{font:700 1.15rem var(--display);text-decoration:none}
 nav ul{display:flex;gap:26px;list-style:none;padding:0}
-nav ul a{text-decoration:none;color:#B7BFDA;font-weight:500;font-size:.98rem}
+nav ul a{white-space:nowrap;text-decoration:none;color:#B7BFDA;font-weight:500;font-size:.98rem}
 nav ul a:hover{color:#fff}
 .hero{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;padding:40px 0 84px}
 .pill{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;font-weight:600;color:#D8DEF5;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:6px 14px;border-radius:999px}
@@ -47,7 +47,7 @@ nav ul a:hover{color:#fff}
 .stats span{font-size:.88rem;color:#9AA4C4}
 .photo-wrap{position:relative;justify-self:center;width:min(100%,380px)}
 .photo-wrap::before{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px dashed rgba(255,180,74,.55);animation:spin 40s linear infinite}
-.photo{position:relative;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:50%;display:block;border:6px solid var(--ink2)}
+.photo{position:relative;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:50%;display:block;border:6px solid var(--ink2)}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 /* sections */
@@ -139,7 +139,7 @@ footer{background:var(--ink);color:#8E98BA;text-align:center;font-size:.9rem;pad
  .projects,.skills{grid-template-columns:1fr}
  .job{grid-template-columns:1fr;gap:6px}
 }
-@media (max-width:520px){nav ul li:nth-child(n+3){display:none}}
+@media (max-width:520px){nav ul li:nth-child(n+3){display:none}nav ul{gap:18px}nav .brand{font-size:1.02rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
