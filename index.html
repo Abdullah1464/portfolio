@@ -134,12 +134,18 @@ footer{background:var(--ink);color:#8E98BA;text-align:center;font-size:.9rem;pad
 @media (max-width:900px){
  .caps{grid-template-columns:1fr}.product{padding:30px 22px}
  .hero{grid-template-columns:1fr;gap:44px;padding-bottom:64px}
- .photo-wrap{width:min(78%,300px);order:-1;justify-self:start}
+ .photo-wrap{width:min(80%,320px);order:-1;justify-self:center;margin-top:8px}
  .feature{grid-template-columns:1fr;padding:32px 24px;gap:36px}
  .projects,.skills{grid-template-columns:1fr}
  .job{grid-template-columns:1fr;gap:6px}
 }
-@media (max-width:520px){nav ul li:nth-child(n+3){display:none}nav ul{gap:18px}nav .brand{font-size:1.02rem}}
+.menu-btn{display:none;font:600 .92rem var(--body);color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);padding:8px 18px;border-radius:999px;cursor:pointer}
+@media (max-width:620px){
+ .menu-btn{display:inline-block}
+ nav ul{display:none;position:absolute;top:calc(100% + 2px);left:0;right:0;flex-direction:column;gap:0;background:var(--ink2);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:8px;z-index:20}
+ nav ul.open{display:flex}
+ nav ul a{display:block;padding:12px 14px;font-size:1rem;color:#D8DEF5}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -148,7 +154,8 @@ footer{background:var(--ink);color:#8E98BA;text-align:center;font-size:.9rem;pad
  <div class="wrap">
   <nav aria-label="Main">
    <a class="brand" href="#">Muhammad Abdullah</a>
-   <ul><li><a href="#walletfinder">Products</a></li><li><a href="#agent">AI Agent</a></li><li><a href="#work">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
+   <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+   <ul id="menu"><li><a href="#walletfinder">Products</a></li><li><a href="#agent">AI Agent</a></li><li><a href="#work">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul>
   </nav>
   <header class="hero">
    <div>
@@ -323,6 +330,10 @@ footer{background:var(--ink);color:#8E98BA;text-align:center;font-size:.9rem;pad
 <script>
 (function(){
  document.getElementById('yr').textContent=new Date().getFullYear();
+ var mb=document.getElementById('menuBtn'),mn=document.getElementById('menu');
+ function setMenu(o){mn.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'}
+ mb.addEventListener('click',function(){setMenu(!mn.classList.contains('open'))});
+ mn.addEventListener('click',function(e){if(e.target.tagName==='A')setMenu(false)});
  var steps=document.querySelectorAll('.step'),badge=document.getElementById('badge'),t=[];
  function clear(){t.forEach(clearTimeout);t=[];steps.forEach(function(s){s.className=s.className.replace(/ ?(on|done)/g,'')});badge.textContent='Waiting for approval'}
  function show(i){steps[i].classList.add('on')}
